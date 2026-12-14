@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Agmeth · Portafolio</title>
+<meta name="claude:search" content="Portafolio personal con foto de perfil, proyectos de GitHub presentados como tomos de manga, una ilustración con enlace al diseño en Figma y botones de contacto. Fondo de eclipse rojo, brasas y un cursor de espada. Parecido a un portafolio gótico de desarrollador.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Pirata+One&family=Cinzel:wght@500;700&display=swap">
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<canvas id="fx"></canvas><div class="bg" id="bgd"></div>
+<main>
+  <header>
+    <div class="avatar hot"><img src="img/perfil.jpg" alt="Foto de perfil de Agmeth"></div>
+    <h1>Agmeth</h1>
+    <p class="full">Agmeth Smith Barrero Hernandez</p>
+    <p class="sub">Portafolio · Proyectos</p>
+  </header>
+  <section>
+    <h2>Proyectos</h2>
+    <p class="note">Haz clic en un tomo para abrir su repositorio en GitHub.</p>
+    <div class="shelf" id="shelf"></div>
+  </section>
+  <section>
+    <h2>Diseño</h2>
+    <div class="design hot"><img src="img/logo.jpg" alt="Logo AG de Agmeth"></div>
+    <a class="btn hot" href="https://www.figma.com/design/ckPHaNPwSNGbGkf6J89Wcb/Portafolio-Agmeth-%C2%B7-Escritorio--Tablet-y-Celular?node-id=0-1&p=f&t=fNoXqYVjM0jHjFr4-0" target="_blank" rel="noopener">Figma página</a>
+  </section>
+  <section>
+    <h2>Contacto</h2>
+    <div class="links">
+      <a class="btn hot" href="https://github.com/agmethsmith-prog" target="_blank" rel="noopener"><img class="gh" src="img/github.png" alt="">GitHub</a>
+      <a class="btn hot" href="mailto:agmethsmith@gmail.com">✉ Correo</a>
+      <a class="btn hot" href="https://wa.me/573113622620" target="_blank" rel="noopener">💬 WhatsApp</a>
+    </div>
+  </section>
+  <footer>© 2026 Agmeth Smith Barrero Hernandez</footer>
+</main>
+<div class="modal" id="modal" role="dialog" aria-label="Imagen de la página">
+  <button class="x hot" id="mx" type="button" aria-label="Cerrar">✕</button>
+  <img src="img/pagina.jpg" alt="Imagen de la página del portafolio">
+</div>
+<div id="sword"><svg viewBox="0 0 40 150" width="40" height="150">
+  <polygon points="20,0 31,14 29,92 11,92 9,14" fill="#aeb4ba" stroke="#2a2d31" stroke-width="1.5"/>
+  <polygon points="20,0 20,92 11,92 9,14" fill="#7d848b"/>
+  <rect x="2" y="92" width="36" height="8" rx="2" fill="#3b1a1c" stroke="#000"/>
+  <rect x="16" y="100" width="8" height="38" fill="#2a1213" stroke="#000"/>
+  <circle cx="20" cy="143" r="6" fill="#5a1a1e" stroke="#000"/>
+</svg></div>
+<script src="js/script.js"></script>
+</body>
+</html>
